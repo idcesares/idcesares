@@ -3,7 +3,7 @@
 
   <h1>Isaac D'Césares</h1>
 
-  <p><strong>Educational technology leader · Researcher · Builder</strong></p>
+  <p><strong>Educational technology leader · Researcher · Developer</strong></p>
 
   <p><em>Where cognition meets code — and prototypes are expected to survive contact with reality.</em></p>
 
