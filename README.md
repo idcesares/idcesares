@@ -22,7 +22,7 @@
 
 ## Technology should expand human agency
 
-At [Sesc's National Department](https://www.sesc.com.br), I coordinate educational technology initiatives across Brazil. At [PPGI/UFRJ](https://ppgi.ufrj.br), I research explainable and auditable AI. Based in Rio de Janeiro, I also teach and build tools that make complex ideas easier to work with. Between classrooms, institutions, research papers, and codebases, they all have edge cases.
+At [Sesc's National Department](https://www.sesc.com.br), I coordinate educational technology initiatives across Brazil. At [PPGI/UFRJ](https://ppgi.ufrj.br), I research explainable and auditable AI. Based in Rio de Janeiro, I also teach and build tools that make complex ideas easier to work with. I spend a fair amount of time translating between classrooms, institutions, research papers, and codebases. Somehow, they all have edge cases.
 
 ## Selected work
 
