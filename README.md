@@ -22,62 +22,25 @@
 
 ## Technology should expand human agency
 
-I work at the intersection of **education, artificial intelligence, and digital systems** — turning emerging technology into infrastructure, learning experiences, and research that people can actually use.
-
-At [Sesc's National Department](https://www.sesc.com.br), I coordinate educational technology initiatives designed to work across Brazil's very different realities. At [PPGI/UFRJ](https://ppgi.ufrj.br), I research explainable and auditable AI. I also teach, speak, and build tools that make complex ideas easier to understand without pretending they were simple all along.
-
-Based in Rio de Janeiro, I spend a fair amount of time translating between classrooms, institutions, research papers, and codebases. Somehow, they all have edge cases.
-
-## What I do
-
-| Lead | Research | Build & teach |
-| --- | --- | --- |
-| National-scale educational technology, digital transformation, platforms, and institutional adoption. | Explainable AI, provenance, human oversight, and systems whose decisions can be inspected. | Open-source products, learning experiences, and technical ideas made useful beyond the lab. |
+At [Sesc's National Department](https://www.sesc.com.br), I coordinate educational technology initiatives across Brazil. At [PPGI/UFRJ](https://ppgi.ufrj.br), I research explainable and auditable AI. Based in Rio de Janeiro, I also teach and build tools that make complex ideas easier to work with. Between classrooms, institutions, research papers, and codebases, they all have edge cases.
 
 ## Selected work
 
-*A deliberately short list. A profile should offer evidence, not require an archaeological expedition through every repository.*
-
 | Project | What it does |
 | --- | --- |
-| **[GreenRisk](https://github.com/idcesares/GreenRisk)** · [paper & DOI](https://doi.org/10.5281/zenodo.21122389) | An explainable-by-construction instrument for scoring greenwashing risk in corporate climate disclosures, with fuzzy rules, activation traces, and W3C PROV-O provenance. |
-| **[Padline](https://github.com/idcesares/padline)** · [live](https://padline.page) | URL-first, no-account collaborative pads with real-time editing, offline resilience, history, and privacy controls — because “open a link and type” is still a very good interface. |
-| **[The Membrane Palette](https://github.com/idcesares/The-Membrane-Palette)** · [showcase](https://membrane-palette.dcesares.dev) | A token-based design system where human warmth meets digital precision, built for both human teams and AI agents. |
-| **[Remove AI Writing Signs](https://github.com/idcesares/remove-ai-writing-signs)** | A reconstruction-based editing system for making AI-assisted prose specific, uneven, and genuinely human — not merely allergic to the word “delve.” |
+| **GreenRisk** · [Code](https://github.com/idcesares/GreenRisk) · [Paper & DOI](https://doi.org/10.5281/zenodo.21122389) | Screens climate disclosures for greenwashing risk and shows which scoring rules fired, with a provenance record for each score. |
+| **Padline** · [Try it](https://padline.page) · [Code](https://github.com/idcesares/padline) | A shared notepad you can open from a link and start editing together in real time, with no account. |
+| **The Membrane Palette** · [Interactive showcase](https://membrane-palette.dcesares.dev) · [Code](https://github.com/idcesares/The-Membrane-Palette) | A token-based design system and component library for people and AI agents building interfaces. |
+| **Aprendizagem Criativa Rio** · [Visit the site](https://aprendizagemcriativa.rio/) | I help build the Rio chapter’s website for educators, including an interactive Creative Learning Spiral that walks through a classroom project. |
+
+**Experiments.** [Remove AI Writing Signs](https://github.com/idcesares/remove-ai-writing-signs) uses a reconstruction-based editing process to make AI-assisted drafts more specific and expressive.
 
 ## Questions I keep working on
 
-- How can AI systems show their reasoning, provenance, and limits without becoming unusable?
+- How can AI systems show how a decision was made, where its inputs came from, and where it might fail?
 - How can educational technology operate at national scale without flattening local reality?
 - How do we design for attention, accessibility, and agency from the architecture onward?
-- What deserves automation — and what still deserves a person?
-
-## Toolkit
-
-**Product & interfaces**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1B756D?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1B756D?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-1B756D?style=flat-square&logo=react&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-1B756D?style=flat-square&logo=astro&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-1B756D?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**AI & data**
-
-![Python](https://img.shields.io/badge/Python-B35530?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-B35530?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-B35530?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-B35530?style=flat-square&logo=pandas&logoColor=white)
-
-**Systems**
-
-![Cloudflare](https://img.shields.io/badge/Cloudflare-5A8A6E?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-5A8A6E?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5A8A6E?style=flat-square&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-5A8A6E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-5A8A6E?style=flat-square&logo=googlecloud&logoColor=white)
-
-Tools change. Principles age more slowly.
+- What deserves automation, and what still deserves a person?
 
 ## Working principles
 
