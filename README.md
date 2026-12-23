@@ -30,7 +30,7 @@ At [Sesc's National Department](https://www.sesc.com.br), I coordinate education
 | --- | --- |
 | **GreenRisk** · [Code](https://github.com/idcesares/GreenRisk) · [Paper & DOI](https://doi.org/10.5281/zenodo.21122389) | Screens climate disclosures for greenwashing risk and shows which scoring rules fired, with a provenance record for each score. |
 | **Padline** · [Try it](https://padline.page) · [Code](https://github.com/idcesares/padline) | A shared notepad you can open from a link and start editing together in real time, with no account. |
-| **The Membrane** · [Interactive showcase](https://membrane-palette.dcesares.dev) · [Code](https://github.com/idcesares/The-Membrane-Palette) | A token-based design system and component library for people and AI agents building interfaces. |
+| **The Membrane** · [Interactive showcase](https://membrane-palette.dcesares.dev) · [Code](https://github.com/idcesares/The-Membrane) | A token-based design system and component library for people and AI agents building interfaces. |
 | **Aprendizagem Criativa Rio** · [Visit the site](https://aprendizagemcriativa.rio/) | I help build the Rio chapter’s website for educators, including an interactive Creative Learning Spiral that walks through a classroom project. |
 
 **Experiments.** [Remove AI Writing Signs](https://github.com/idcesares/remove-ai-writing-signs) uses a reconstruction-based editing process to make AI-assisted drafts more specific and expressive.
